@@ -1,0 +1,30 @@
+[
+    {
+        "id":1,
+        "standard":"10th",
+        "board":"UK Board",
+        "year":2017,
+        "school":"Govt. Inter Collage Sundarnagar Pauri Garhwal Uttarakhand"
+    },
+    {
+        "id":2,
+        "standard":"12th",
+        "board":"UK Board",
+        "year":2019,
+        "school":"Govt. Inter Collage Sundarnagar Pauri Garhwal Uttarakhand"
+    },
+    {
+        "id":3,
+        "standard":"Bachelor of Computer Applications (BCA)",
+        "board":"Kumaun University",
+        "year":"2021-2024",
+        "school":"Amrapali Group Of Institutes, Haldwani"
+    },
+    {
+        "id":4,
+        "standard":"Master of Computer Applications (MCA)",
+        "board":"Sanskaram University",
+        "year":"Pursuing (2025)",
+        "school":"Baba Saheb Ambedkar Institutes of Technologies and Management"
+    }    
+]

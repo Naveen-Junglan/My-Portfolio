@@ -1,0 +1,82 @@
+[
+    {
+        "id": 1,
+        "sub":"HTML5"
+    },
+    {
+        "id": 2,
+        "sub":"CSS3"
+    },
+    {
+        "id": 3,
+        "sub":"Bootstrap 5"
+    },
+    {
+        "id": 4,
+        "sub":"Tailwind CSS"
+    },
+    {
+        "id": 5,
+        "sub":"JaveScript"
+    },
+    {
+        "id": 6,
+        "sub":"jQuery"
+    },
+    {
+        "id": 7,
+        "sub":"Locomotive JS"
+    },
+    {
+        "id": 8,
+        "sub":"GSAP"
+    },
+    {
+        "id": 9,
+        "sub":"Motion JS"
+    },
+    {
+        "id": 10,
+        "sub":"Angular JS"
+    },
+    {
+        "id": 11,
+        "sub":"Node JS"
+    },
+    {
+        "id": 12,
+        "sub":"Express JS"
+    },
+    {
+        "id": 13,
+        "sub":"Mongo DB"
+    },
+    {
+        "id": 14,
+        "sub":"React JS"
+    },    
+    {
+        "id": 15,
+        "sub":"Python"
+    },
+    {
+        "id": 16,
+        "sub":"Django"
+    },
+    {
+        "id": 17,
+        "sub":"SQL"
+    },
+    {
+        "id": 18,
+        "sub":"Java"
+    },
+    {
+        "id": 19,
+        "sub":"Git & GitHub"
+    },
+    {
+        "id": 20,
+        "sub":"Api Intigraton"
+    }
+]

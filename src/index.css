@@ -1,0 +1,239 @@
+/* @import "tailwindcss"; */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  background-color: #383d44;
+  /* text-align: justify; */
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-optical-sizing: auto;
+  font-variant: small-caps;
+}
+
+#Home {
+  padding-top: 3rem;
+}
+
+.home-data {
+  padding-top: 5rem !important;
+}
+
+.home-data h2{
+  /* color: red !important; */
+  text-shadow: 2px 2px 10px white;
+}
+
+img{
+  box-shadow: 1px 1px 10px white, -1px -1px 10px white;
+  
+}
+
+nav {
+  background-color: #6495ED;
+}
+
+.home-data h4 {
+  line-height: 2.8rem;
+  word-spacing: 0.5rem;
+  letter-spacing: 0.3rem;
+  font-style: italic;
+}
+
+.home-data img {
+  width: 16rem;
+}
+
+.homepage {
+  height: auto;
+  background-color: #6495ED;
+}
+
+.card{
+  box-shadow: 4px 4px 10px white, -4px -4px 10px white;
+  margin-bottom: 1rem !important;
+}
+
+.skillprops{
+  animation: divAnimate 1s infinite alternate;
+}
+
+@keyframes divAnimate {
+ 0% { transform: scale(1); }
+  100% { transform: scale(0.98); }
+    
+}
+
+
+/* About page CSS */
+
+#About {
+  line-height: 2rem;
+  padding-top: 5rem;
+
+}
+
+.text-justify {
+  text-align: justify;
+  word-spacing: 1rem;
+}
+
+/* Experiences */
+#Experiences {
+  padding-top: 5rem !important;
+
+}
+
+/* Experiences CSS */
+
+#Experiences {
+  padding-top: 5rem !important;
+}
+
+/* Services CSS */
+
+#Services {
+  padding-top: 5rem !important;
+}
+
+/* Qualifications CSS */
+
+#Qualification {
+  padding-top: 5rem;
+}
+
+/* Skills CSS */
+
+#Skills {
+  padding-top: 5rem;
+}
+
+.col-md-4 .bg-secondary{
+  background: #83a1da !important;
+}
+ 
+/* Contact CSS */
+
+#Contact {
+  padding-top: 5rem;
+}
+
+.contact-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem !important;
+  background-color: #569092;
+  border-radius: 2rem;
+  margin-top: 2.5rem !important;
+  min-height: 46rem;
+  box-shadow: -0.1rem -0.1rem 0.6rem rgb(73, 174, 233), 0.1rem 0.1rem 0.6rem rgb(73, 233, 126);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  background-color: #569092;
+  border-radius: 2rem;
+  min-height: 46rem;
+  box-shadow: 0.1rem 0.1rem 0.6rem rgb(73, 233, 126), -0.1rem -0.1rem 0.6rem rgb(73, 174, 233);
+
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+}
+
+.contact-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 1.3rem;
+  font-size: 1.2rem;
+}
+
+.contact-details h3 {
+  font-size: 2rem;
+  color: rgb(238, 155, 30);
+}
+
+.contact-details p {
+  font-size: 1.2rem;
+  margin-top: -0.8rem;
+}
+
+/* Footer  */
+
+#footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4rem;
+}
+
+#icons div {
+  color: rgb(3, 3, 3);
+  font-size: 2.5rem;
+}
+
+i {
+  color: rgb(231, 217, 217);
+  font-size: 2rem;
+}
+
+#icons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+
+/* Responsive Part of the webpage */
+
+@media (min-width : 476px) {
+  .homepage {
+    height: fit-content !important;
+    background-color: #6495ED;
+  }
+}
+
+@media (min-width : 768px) {
+  .homepage {
+    height: fit-content !important;
+    background-color: #6495ED;
+  }
+}
+
+@media (min-width : 900px) {
+  .homepage {
+    height: fit-content !important;
+    background-color: #6495ED;
+  }
+}

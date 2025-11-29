@@ -1,0 +1,20 @@
+[
+    {
+        "id" : 1,
+        "company": "ADVERTISEMENT TRADING INVESTMENT (ATI)",
+        "duration": "AUGUST – OCTOBER 2024",
+        "designation": "Telecaller",
+        "location" : "Pochanpur Dwarka Sector - 23 New Delhi",
+        "Based_On": "Advertisement and Investment",
+        "Responsiblities": "Responsible for making calls as well as hiring the candidates"
+    },
+    {
+        "id" : 2,
+        "company": "TECHARCHIE PVT. LTD",
+        "duration": "OCTOBER 2024 – JUNE 2025",
+        "location" : "Dwarka Sector - 14 New Delhi",
+        "designation": "Web Developer",
+        "Based_On": "IT Sales",
+        "Responsiblities": "As internee I had joined the organization, at that time I used to update the existing projects (Website), as well as create/develop new responsive websites for client using \"HTML5, CSS3, JavaScript, jQuery, AJAX\" & sometimes I used PHP for backend to only maintain the contact form data. And was also Responsible for editing pictures on \"Adobe Photoshop\" of properties (Like- Floor Plans, Banner, Images)."
+    }
+]

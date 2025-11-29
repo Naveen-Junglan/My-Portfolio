@@ -1,0 +1,27 @@
+[
+    {
+        "id" : 1,
+        "name": "-: Front-end Development :-",
+        "def": "Building the user interface using languages like HTML, CSS, and JavaScript, along with frameworks like React and Angular"
+    },
+    {
+        "id" : 2,
+        "name": "-: Back-end Development :-",
+        "def": " Creating the server-side logic, managing databases, and building APIs."
+    },
+    {
+        "id" : 3,
+        "name": "-: Database Management :-",
+        "def": " Working with SQL databases to store and retrieve as well as arrangment data. "
+    },
+    {
+        "id" : 4,
+        "name": "-: Deployement :-",
+        "def": "Move the code from a local development environment to a live server where it can be accessed on the internet."
+    },
+    {
+        "id" : 5,
+        "name": "-: Collaboration :-",
+        "def": "Working with product managers, designers, and other teams to develop new features."
+    }
+]
